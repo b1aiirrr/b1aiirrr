@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Blair Momanyi Momigi! 👋
 
-<!--
-**b1aiirrr/b1aiirrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🎓 **ICT Diploma Student** at JKUAT TVET Institute (Expected 2026).
+- 🏆 **Certified Mastery** in Computer Programming and MIS (TVET CDACC).
+- ⚡ **Fun Fact:** Former House Captain at Nairobi School.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Frontend:** React, HTML5, CSS3, JavaScript
+- **Backend/Scripting:** Python (Selenium/Automation)
+- **Tools:** GitHub Student Pack, Vercel, VS Code
+- **Networking:** DNS, IP Management, Server Config
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- **[Snackhavehun](link-to-repo):** A React-based web app deployed on Vercel.
+- **[Automation Bot](link-to-repo):** Python/Selenium script for browser-based task optimization.
+
+### 📫 How to reach me:
+- LinkedIn: (https://www.linkedin.com/in/blairmomigi/)
+- Email: tonyblaiirr@gmail.com
