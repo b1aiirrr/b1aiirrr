@@ -1,9 +1,9 @@
 # Hi, I'm Blair Momanyi Momigi! 👋
 
 ### 👨‍💻 About Me
-- 🎓 **ICT Diploma Student** at JKUAT TVET Institute (Expected 2026).
+
 - 🏆 **Certified Mastery** in Computer Programming and MIS (TVET CDACC).
-- ⚡ **Fun Fact:** Former House Captain at Nairobi School.
+
 
 ### 🛠 Tech Stack
 - **Frontend:** React, HTML5, CSS3, JavaScript
